@@ -1,3 +1,6 @@
+# Project Structure
+
+```
 my-project/
 ├── apps/
 │   ├── web/                         # Next.js frontend
@@ -65,3 +68,4 @@ my-project/
 ├── .gitignore
 ├── .env.example
 └── README.md
+```
